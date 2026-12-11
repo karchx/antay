@@ -60,3 +60,16 @@ and stmt =
     | Loop of loc * stmt list
 and program =
     | Func of loc * Fn_name.t * Var_name.t list * stmt list
+
+
+let string_of_bin_op = function
+    | BinOpPlus -> "+"
+    | BinOpMinus -> "-"
+    | BinOpMult -> "*"
+    | BinOpDiv -> "/"
+    | BinOpEq -> "="
+    | BinOpGt -> ">"
+    | BinOpGte -> ">="
+    | BinOpLt -> "<"
+    | BinOpLte -> "<="
+

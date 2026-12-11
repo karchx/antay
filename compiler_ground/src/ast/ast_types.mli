@@ -53,3 +53,6 @@ and stmt =
 and program =
     | Func of loc * Fn_name.t * Var_name.t list * stmt list
 
+
+val string_of_bin_op : bin_op -> string
+
